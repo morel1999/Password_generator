@@ -1,0 +1,2 @@
+# Aucune dépendance externe requise - utilise uniquement la stdlib Python
+# Python 3.9+
